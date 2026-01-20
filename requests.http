@@ -1,0 +1,15 @@
+POST http://localhost:8081/gestao/create
+Content-Type: application/json
+
+{
+    "descricao": "almoco de segunda",
+    "valor": 45,
+    "categoria": "Refeicao",
+    "email": "guilherme@gmail.com",
+    "data": "2025-06-09"
+}
+
+###
+
+GET http://localhost:8081/gestao/getByEmail?email=guilherme@gmail.com
+Content-Type: application/json
